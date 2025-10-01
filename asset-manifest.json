@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/Portfolio-X/static/css/main.e86dc37b.css",
+    "main.js": "/Portfolio-X/static/js/main.8d6d6c06.js",
+    "static/js/453.2c80f9d7.chunk.js": "/Portfolio-X/static/js/453.2c80f9d7.chunk.js",
+    "static/media/pi5.jpg": "/Portfolio-X/static/media/pi5.cf93a15c3199d6abdfdc.jpg",
+    "static/media/man.jpg": "/Portfolio-X/static/media/man.b4d54f418e84d2030a6d.jpg",
+    "static/media/B3.jpg": "/Portfolio-X/static/media/B3.bfe7b7f193c8e048d0dd.jpg",
+    "static/media/B1.jpg": "/Portfolio-X/static/media/B1.1023134e653bdf0bd4be.jpg",
+    "static/media/F2.jpg": "/Portfolio-X/static/media/F2.b28ddb9152fbf2b93902.jpg",
+    "static/media/B2.jpg": "/Portfolio-X/static/media/B2.339295e3a10090636d3e.jpg",
+    "static/media/F1.jpg": "/Portfolio-X/static/media/F1.503ec38b8364a5d5542c.jpg",
+    "static/media/F6.jpg": "/Portfolio-X/static/media/F6.f42568c9784874b026fd.jpg",
+    "static/media/facelogo.png": "/Portfolio-X/static/media/facelogo.6201ce6c95158bf8bc0a.png",
+    "static/media/pi4.jpg": "/Portfolio-X/static/media/pi4.f855f4186bb88d3c10ed.jpg",
+    "static/media/pi3.jpg": "/Portfolio-X/static/media/pi3.1b12387b3ea98ae677ef.jpg",
+    "static/media/pi6.jpg": "/Portfolio-X/static/media/pi6.a58872f42239d3f9e961.jpg",
+    "static/media/F3.jpg": "/Portfolio-X/static/media/F3.d82bae914d8585f1a779.jpg",
+    "static/media/F4.jpg": "/Portfolio-X/static/media/F4.348539ffd5d885bc70a6.jpg",
+    "static/media/F5.jpg": "/Portfolio-X/static/media/F5.6eefbd4f0aba589cd4d4.jpg",
+    "static/media/contact.jpg": "/Portfolio-X/static/media/contact.cafabe7915cd3d418fd9.jpg",
+    "static/media/pi2.jpg": "/Portfolio-X/static/media/pi2.f792a7d40568a6c0bc97.jpg",
+    "static/media/pi1.jpg": "/Portfolio-X/static/media/pi1.0153c289f3f7021a4ca5.jpg",
+    "index.html": "/Portfolio-X/index.html",
+    "main.e86dc37b.css.map": "/Portfolio-X/static/css/main.e86dc37b.css.map",
+    "main.8d6d6c06.js.map": "/Portfolio-X/static/js/main.8d6d6c06.js.map",
+    "453.2c80f9d7.chunk.js.map": "/Portfolio-X/static/js/453.2c80f9d7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e86dc37b.css",
+    "static/js/main.8d6d6c06.js"
+  ]
+}
